@@ -1,6 +1,8 @@
 # Fastest Phone Normalizer
 
 [![make.fun bounty](https://make.fun/badge/u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984)
+![rank](https://make.fun/badge/u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984/15315980484c-lgtm/phone-normalizer-makefun/rank.svg)
+![reward](https://make.fun/badge/u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984/15315980484c-lgtm/phone-normalizer-makefun/reward.svg)
 [![GitHub](https://img.shields.io/badge/github-15315980484c--lgtm%2Fphone--normalizer--makefun-blue)](https://github.com/15315980484c-lgtm/phone-normalizer-makefun)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Node.js 22](https://img.shields.io/badge/node-22-brightgreen.svg)](https://nodejs.org/)
